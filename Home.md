@@ -31,6 +31,7 @@ You are expected to know how to edit resource packs to add your own piles.<br>
 That's really about it! Piles is a simple plugin
 
 
+
 <br><br>
-You can download a copy of the resource pack [here](https://github.com/user-attachments/files/17707876/Piles.zip)<br>
-Its sha1 is `3263848442be091120c0f10bc08018fd067e6328`
+You can download a copy of the resource pack [here](https://github.com/user-attachments/files/17712809/Piles.zip)<br>
+Its sha1 is `2bdeb7005e3bad3f9b801da983da7e2ef1fcdae2`
