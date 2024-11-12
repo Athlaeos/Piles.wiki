@@ -17,7 +17,7 @@ This permission stacks! Having piles.extra.2 and piles.extra.3 would give 5 extr
 
 
 To add more piles, execute the following command while holding the pile item in your hand <br>
-/piles create <piletype> <name> <display> <maxsize> <solid> <placementsound> <destructionsound> <takesound> <custommodeldata><br>
+/piles create [piletype] [name] [display] [maxsize] [solid] [placementsound] [destructionsound] [takesound] [custommodeldata]<br>
 You are expected to know how to edit resource packs to add your own piles.<br>
 <br>
 `piletype` refers to the manner in which the held item is accepted into the pile. They act as rules which you can use to make piles out of custom items. <br>
