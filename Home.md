@@ -33,5 +33,8 @@ That's really about it! Piles is a simple plugin
 
 
 <br><br>
-You can download a copy of the resource pack [here](https://github.com/user-attachments/files/17712809/Piles.zip)<br>
-Its sha1 is `2bdeb7005e3bad3f9b801da983da7e2ef1fcdae2`
+# Resource Pack
+| Version | Download Link | Sha1 Hash |
+| --- | --- | --- |
+| 1.20-1.21.3 | https://github.com/user-attachments/files/17712809/Piles.zip | `2bdeb7005e3bad3f9b801da983da7e2ef1fcdae2` |
+| 1.21.4+ | https://github.com/user-attachments/files/18075765/Piles.zip | `fb88e63894c2d2e67109727d2278dbfb1a8655c8` |
