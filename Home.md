@@ -39,5 +39,8 @@ That's really about it! Piles is a simple plugin
 | 1.20-1.21.3 | https://github.com/user-attachments/files/21706035/Piles_1.21.3-.zip | `39d0514cd2c966fcf53571432c81af3d8bc3b42c` |
 | 1.21.4+ | https://github.com/user-attachments/files/21706037/Piles_1.21.4%2B.zip | `3c7b2c9b64c1ab3438e65b0ce52b062dbcd03812` |
 
+# ItemsAdder
+https://github.com/Shimamura-Tako/Piles-ItemsAdderFIX
+(not by me)
 
 
